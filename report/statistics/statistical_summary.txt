@@ -1,0 +1,309 @@
+====================================================
+      STATISTICAL EXPLORATORY DATA ANALYSIS
+====================================================
+
+1. DATASET OVERVIEW
+----------------------------------------------------
+Rows: 1,000
+Columns: 87
+Target column: DEFAULT
+Target dtype: int64
+Target mean: 0.2840
+Target median: 0.0000
+Target std: 0.4512
+Target skewness: 0.9594
+Target kurtosis: -1.0816
+
+2. NUMERIC FEATURE SUMMARY
+----------------------------------------------------
+Feature: CAT_DEBT
+  Count: 1,000
+  Mean: 0.9440
+  Median: 1.0000
+  Std: 0.2300
+  Min: 0.0000
+  Max: 1.0000
+  Skewness: -3.8680
+  Kurtosis: 12.9873
+
+Feature: CAT_CREDIT_CARD
+  Count: 1,000
+  Mean: 0.2360
+  Median: 0.0000
+  Std: 0.4248
+  Min: 0.0000
+  Max: 1.0000
+  Skewness: 1.2453
+  Kurtosis: -0.4501
+
+Feature: CAT_MORTGAGE
+  Count: 1,000
+  Mean: 0.1730
+  Median: 0.0000
+  Std: 0.3784
+  Min: 0.0000
+  Max: 1.0000
+  Skewness: 1.7316
+  Kurtosis: 1.0005
+
+Feature: CAT_SAVINGS_ACCOUNT
+  Count: 1,000
+  Mean: 0.9930
+  Median: 1.0000
+  Std: 0.0834
+  Min: 0.0000
+  Max: 1.0000
+  Skewness: -11.8442
+  Kurtosis: 138.5620
+
+Feature: CAT_DEPENDENTS
+  Count: 1,000
+  Mean: 0.1500
+  Median: 0.0000
+  Std: 0.3573
+  Min: 0.0000
+  Max: 1.0000
+  Skewness: 1.9633
+  Kurtosis: 1.8584
+
+Feature: CREDIT_SCORE
+  Count: 1,000
+  Mean: 586.7120
+  Median: 596.0000
+  Std: 63.4139
+  Min: 300.0000
+  Max: 800.0000
+  Skewness: -1.0053
+  Kurtosis: 2.0329
+
+Feature: INCOME
+  Count: 1,000
+  Mean: 121610.0190
+  Median: 85090.0000
+  Std: 113716.6996
+  Min: 0.0000
+  Max: 662094.0000
+  Skewness: 1.1950
+  Kurtosis: 1.0774
+
+Feature: SAVINGS
+  Count: 1,000
+  Mean: 413189.5970
+  Median: 273850.5000
+  Std: 442916.0371
+  Min: 0.0000
+  Max: 2911863.0000
+  Skewness: 1.7650
+  Kurtosis: 4.3880
+
+Feature: DEBT
+  Count: 1,000
+  Mean: 790718.0450
+  Median: 395095.5000
+  Std: 981790.3914
+  Min: 0.0000
+  Max: 5968620.0000
+  Skewness: 1.7259
+  Kurtosis: 3.2031
+
+Feature: R_SAVINGS_INCOME
+  Count: 1,000
+  Mean: 4.0635
+  Median: 2.5454
+  Std: 3.9681
+  Min: 0.0000
+  Max: 16.1112
+  Skewness: 1.1683
+  Kurtosis: 0.3381
+
+Feature: R_DEBT_INCOME
+  Count: 1,000
+  Mean: 6.0684
+  Median: 4.9116
+  Std: 5.8479
+  Min: 0.0000
+  Max: 37.0006
+  Skewness: 1.7250
+  Kurtosis: 4.2105
+
+Feature: R_DEBT_SAVINGS
+  Count: 1,000
+  Mean: 5.8673
+  Median: 2.0000
+  Std: 16.7884
+  Min: 0.0000
+  Max: 292.8421
+  Skewness: 8.8362
+  Kurtosis: 110.9455
+
+Feature: T_EXPENDITURE_12
+  Count: 1,000
+  Mean: 104330.8240
+  Median: 80639.0000
+  Std: 89250.1930
+  Min: 1177.0000
+  Max: 472924.0000
+  Skewness: 1.0980
+  Kurtosis: 0.8045
+
+Feature: R_EXPENDITURE
+  Count: 1,000
+  Mean: 0.5126
+  Median: 0.5199
+  Std: 0.0797
+  Min: 0.1769
+  Max: 0.7427
+  Skewness: -0.4156
+  Kurtosis: 0.7121
+
+Feature: R_EXPENDITURE_INCOME
+  Count: 1,000
+  Mean: 0.9436
+  Median: 0.9091
+  Std: 0.1690
+  Min: 0.6667
+  Max: 2.0002
+  Skewness: 1.9011
+  Kurtosis: 8.7838
+
+Feature: T_GROCERIES_12
+  Count: 1,000
+  Mean: 18027.6020
+  Median: 9510.5000
+  Std: 19207.3095
+  Min: 208.0000
+  Max: 94250.0000
+  Skewness: 1.4986
+  Kurtosis: 1.8114
+
+Feature: R_GROCERIES
+  Count: 1,000
+  Mean: 0.5092
+  Median: 0.5162
+  Std: 0.0572
+  Min: 0.2673
+  Max: 0.6559
+  Skewness: -0.6880
+  Kurtosis: 0.9443
+
+Feature: R_GROCERIES_INCOME
+  Count: 1,000
+  Mean: 0.1565
+  Median: 0.1330
+  Std: 0.0889
+  Min: 0.0000
+  Max: 0.5635
+  Skewness: 1.2516
+  Kurtosis: 1.6568
+
+
+3. CORRELATION WITH TARGET
+----------------------------------------------------
+Feature: CAT_DEBT
+  Pearson correlation: 0.0377 (p=2.342e-01)
+  Spearman correlation: 0.0377 (p=2.342e-01)
+
+Feature: CAT_CREDIT_CARD
+  Pearson correlation: 0.1200 (p=1.427e-04)
+  Spearman correlation: 0.1200 (p=1.427e-04)
+
+Feature: CAT_MORTGAGE
+  Pearson correlation: 0.0403 (p=2.033e-01)
+  Spearman correlation: 0.0403 (p=2.033e-01)
+
+Feature: CAT_SAVINGS_ACCOUNT
+  Pearson correlation: -0.0269 (p=3.952e-01)
+  Spearman correlation: -0.0269 (p=3.952e-01)
+
+Feature: CAT_DEPENDENTS
+  Pearson correlation: 0.0646 (p=4.114e-02)
+  Spearman correlation: 0.0646 (p=4.114e-02)
+
+Feature: CREDIT_SCORE
+  Pearson correlation: -0.3331 (p=2.457e-27)
+  Spearman correlation: -0.2968 (p=8.855e-22)
+
+Feature: INCOME
+  Pearson correlation: 0.0087 (p=7.845e-01)
+  Spearman correlation: -0.0224 (p=4.795e-01)
+
+Feature: SAVINGS
+  Pearson correlation: -0.0076 (p=8.114e-01)
+  Spearman correlation: -0.0376 (p=2.349e-01)
+
+Feature: DEBT
+  Pearson correlation: 0.1146 (p=2.832e-04)
+  Spearman correlation: 0.1291 (p=4.241e-05)
+
+Feature: R_SAVINGS_INCOME
+  Pearson correlation: -0.0605 (p=5.587e-02)
+  Spearman correlation: -0.0710 (p=2.469e-02)
+
+Feature: R_DEBT_INCOME
+  Pearson correlation: 0.2930 (p=2.978e-21)
+  Spearman correlation: 0.2486 (p=1.488e-15)
+
+Feature: R_DEBT_SAVINGS
+  Pearson correlation: 0.1370 (p=1.384e-05)
+  Spearman correlation: 0.1745 (p=2.797e-08)
+
+Feature: T_EXPENDITURE_12
+  Pearson correlation: 0.0054 (p=8.654e-01)
+  Spearman correlation: -0.0201 (p=5.262e-01)
+
+Feature: R_EXPENDITURE
+  Pearson correlation: 0.0519 (p=1.012e-01)
+  Spearman correlation: 0.0494 (p=1.188e-01)
+
+Feature: R_EXPENDITURE_INCOME
+  Pearson correlation: 0.0241 (p=4.467e-01)
+  Spearman correlation: 0.0336 (p=2.886e-01)
+
+Feature: T_GROCERIES_12
+  Pearson correlation: 0.0343 (p=2.782e-01)
+  Spearman correlation: 0.0034 (p=9.157e-01)
+
+Feature: R_GROCERIES
+  Pearson correlation: 0.0402 (p=2.046e-01)
+  Spearman correlation: 0.0646 (p=4.110e-02)
+
+Feature: R_GROCERIES_INCOME
+  Pearson correlation: 0.0853 (p=6.965e-03)
+  Spearman correlation: 0.0852 (p=6.993e-03)
+
+
+4. CATEGORICAL FEATURE DISTRIBUTION
+----------------------------------------------------
+Feature: CAT_GAMBLING (3 unique values)
+  No: 620
+  High: 264
+  Low: 116
+
+
+5. MISSING VALUE ANALYSIS
+----------------------------------------------------
+No missing values detected.
+
+6. MUTUAL INFORMATION
+----------------------------------------------------
+  CREDIT_SCORE: 0.0750
+  R_DEBT_SAVINGS: 0.0357
+  CAT_CREDIT_CARD: 0.0280
+  INCOME: 0.0265
+  R_DEBT_INCOME: 0.0200
+  T_GROCERIES_12: 0.0183
+  CAT_MORTGAGE: 0.0168
+  R_SAVINGS_INCOME: 0.0110
+  CAT_SAVINGS_ACCOUNT: 0.0100
+  DEBT: 0.0087
+  R_EXPENDITURE_INCOME: 0.0024
+  T_EXPENDITURE_12: 0.0005
+  CAT_DEBT: 0.0000
+  CAT_DEPENDENTS: 0.0000
+  SAVINGS: 0.0000
+  R_EXPENDITURE: 0.0000
+  R_GROCERIES: 0.0000
+  R_GROCERIES_INCOME: 0.0000
+
+====================================================
+End of Statistical Report

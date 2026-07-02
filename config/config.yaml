@@ -1,0 +1,55 @@
+project_name: Apeiron AI Capstone Project
+
+paths:
+  data_dir: data
+  raw_dir: data/raw
+  processed_dir: data/processed
+  input_file: data/raw/credit_score.csv
+  output_file: data/processed/credit_score_cleaned.csv
+  processed_features_file: data/processed/processed_features.csv
+  notebook_dir: notebook
+  report_dir: report
+  statistics_report: report/statistics/statistical_summary.txt
+  src_dir: src
+
+cleaning:
+  remove_duplicates: true
+  fill_numeric_missing_with: median
+  fill_categorical_missing_with: unknown
+  normalize_column_names: true
+  save_cleaned_data: true
+
+features:
+  target_column: DEFAULT
+  categorical_features:
+    - CAT_GAMBLING
+    - CAT_DEBT
+    - CAT_CREDIT_CARD
+    - CAT_MORTGAGE
+    - CAT_SAVINGS_ACCOUNT
+    - CAT_DEPENDENTS
+    - CREDIT_SCORE
+  numeric_features:
+    - INCOME
+    - SAVINGS
+    - DEBT
+    - R_SAVINGS_INCOME
+    - R_DEBT_INCOME
+    - R_DEBT_SAVINGS
+    - T_EXPENDITURE_12
+    - R_EXPENDITURE
+    - R_EXPENDITURE_INCOME
+    - T_GROCERIES_12
+    - R_GROCERIES
+    - R_GROCERIES_INCOME
+  drop_columns:
+    - CUST_ID
+
+model:
+  type: random_forest
+  random_state: 42
+  test_size: 0.2
+  n_estimators: 200
+  max_depth: 10
+  scoring: accuracy
+  training_output: models/random_forest_model.joblib
